@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#E9DDF7"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update Electricity Bill"
+                android:textSize="25sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Edit your monthly electricity details"
+                android:textSize="13sp"
+                android:textColor="#665778"
+                android:gravity="center"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Bill Information"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Month"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:layout_marginTop="8dp" />
+
+            <Spinner
+                android:id="@+id/updateSpinnerMonth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#CDB5E8" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Electricity Units (kWh)"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:layout_marginTop="18dp" />
+
+            <EditText
+                android:id="@+id/updateEditUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Enter units (1 - 1000)"
+                android:inputType="number"
+                android:textColor="#514264"
+                android:textColorHint="#998BA7"
+                android:backgroundTint="#CDB5E8" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rebate Percentage (%)"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:layout_marginTop="18dp" />
+
+            <TextView
+                android:id="@+id/updateTextRebateValue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rebate: 0%"
+                android:textSize="16sp"
+                android:textColor="#8061A7"
+                android:layout_marginTop="8dp" />
+
+            <SeekBar
+                android:id="@+id/updateSeekBarRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="50"
+                android:progress="0"
+                android:progressTint="#A98BCB"
+                android:thumbTint="#8061A7" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/buttonUpdateBill"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Changes"
+            android:textColor="#514264"
+            android:textStyle="bold"
+            android:backgroundTint="#CDB5E8"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

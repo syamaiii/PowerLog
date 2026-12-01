@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#E9DDF7"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="About PowerLog"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Get to know the app!"
+                android:textSize="13sp"
+                android:textColor="#665778"
+                android:gravity="center"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="20dp">
+
+            <ImageView
+                android:id="@+id/imageStudent"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:src="@drawable/student_photo"
+                android:scaleType="centerCrop"
+                android:contentDescription="Student Photo"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Creator's Information"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#514264"
+                android:layout_marginTop="20dp" />
+
+            <TextView
+                android:id="@+id/textStudentName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Full Name:Iesya Maisara Binti Irfan Satria"
+                android:textSize="16sp"
+                android:textColor="#665778"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/textStudentID"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Student ID:2024246322"
+                android:textSize="16sp"
+                android:textColor="#665778"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/textCourse"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Course: CDCS240"
+                android:textSize="16sp"
+                android:textColor="#665778"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use PowerLog"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#514264" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Select the month from the dropdown list.\n\n2. Enter your electricity usage in kWh (between 1 and 1000).\n\n3. Adjust the rebate slider between 0% and 5%.\n\n4. Tap Calculate Bill to calculate and save your electricity bill.\n\n5. View Bill History to see previously saved bills.\n\n6. Select a bill to view, update or delete its information."
+                android:textSize="15sp"
+                android:textColor="#665778"
+                android:layout_marginTop="12dp"
+                android:lineSpacingExtra="5dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="20dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Application Website"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#514264" />
+
+            <TextView
+                android:id="@+id/textWebsite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="GitHub: Add your application URL here"
+                android:textSize="16sp"
+                android:textColor="#8061A7"
+                android:textStyle="bold"
+                android:layout_marginTop="12dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 PowerLog. All Rights Reserved."
+            android:textSize="13sp"
+            android:textColor="#8061A7"
+            android:gravity="center"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
