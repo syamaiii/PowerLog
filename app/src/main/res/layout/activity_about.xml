@@ -143,7 +143,7 @@
                 android:id="@+id/textWebsite"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="GitHub: Add your application URL here"
+                android:text="GitHub: https://github.com/syamaiii/PowerLog.git"
                 android:textSize="16sp"
                 android:textColor="#8061A7"
                 android:textStyle="bold"

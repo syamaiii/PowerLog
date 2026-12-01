@@ -21,7 +21,7 @@ public class AboutActivity extends AppCompatActivity {
         TextView textWebsite = findViewById(R.id.textWebsite);
 
         textWebsite.setOnClickListener(v -> {
-            String url = "https://github.com/yourusername/PowerLog";
+            String url = "https://github.com/syamaiii/PowerLog.git";
             Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
             startActivity(intent);
         });
